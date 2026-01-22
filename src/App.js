@@ -3,7 +3,7 @@ import './App.css';
 import {StepBackwardOutlined} from '@ant-design/icons'
 
 function App() {
-  const buttonNames = ['가', '나', '다'];
+  const buttonNames = ['가', '나', '다', '라'];
 
   return (
     <div className="App">
